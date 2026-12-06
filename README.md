@@ -32,7 +32,7 @@ Step 10: Publishing and Sharing the Profile
 Once all sections are filled in, click “View profile” to see how it appears to others. Click the “Share profile” or “Copy link to profile” option to get a shareable URL, which can be added to a resume, email signature, or ID card for easy access by recruiters, peers, and students.
 SAMPLE OUTPUT SCREEN
 The screen below shows a sample completed LinkedIn profile page, illustrating how the name, headline, About section, and Experience section appear once the profile has been filled in.
-<img width="592" height="340" alt="image" src="https://github.com/user-attachments/assets/b65f9ee6-ee84-46f7-9c46-b0340b903fdf" />
+<img width="587" height="331" alt="image" src="https://github.com/user-attachments/assets/8f4ad6a3-13c2-4e2c-bcc7-b0a622ab58b6" />
 
 OUTPUT
 A simple, professional LinkedIn profile page is created, containing a profile photo, background banner, headline, About summary, Education, Experience, and Skills sections, and is ready to be shared through a public profile link.
